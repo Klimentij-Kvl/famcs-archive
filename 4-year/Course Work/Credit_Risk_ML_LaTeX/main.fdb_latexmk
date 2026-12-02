@@ -1,0 +1,20 @@
+# Fdb version 4
+["pdflatex"] 1795167258.66622 "/home/klimentij/University/famcs-archive-work/famcs-archive/4-year/Course Work/Credit_Risk_ML_LaTeX/main.tex" "main.pdf" "main" 1795167258.78369 2
+  "/home/klimentij/University/famcs-archive-work/famcs-archive/4-year/Course Work/Credit_Risk_ML_LaTeX/main.tex" 1795154416 111152 8c548227e5654c2203fd5226bf51b9c0 ""
+  "/usr/share/texmf-dist/fonts/map/fontname/texfonts.map" 1775415801 3524 cb3e574dea2d1052e39280babc910dc8 ""
+  "/usr/share/texmf-dist/fonts/tfm/public/cm/cmr12.tfm" 1775415801 1288 655e228510b4c2a1abe905c368440826 ""
+  "/usr/share/texmf-dist/tex/latex/base/exscale.sty" 1775415801 2581 e3b93c96ce990e6e2ffc819a28b77ea9 ""
+  "/usr/share/texmf-dist/tex/latex/extsizes/extreport.cls" 1775415801 23786 cbd79291aa0922c48a73753b97cabb5f ""
+  "/usr/share/texmf-dist/tex/latex/extsizes/size14.clo" 1775415801 6214 cc6d832fdd2fc5f4a20ee1a002f45d0f ""
+  "/usr/share/texmf-dist/tex/latex/fontspec/fontspec.sty" 1775415801 3804 debc05110ffb506cef68ea4e72c7bcee ""
+  "/usr/share/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def" 1775415801 30662 bfd6e864f4ffc5018b0e2b6260c3181c ""
+  "/usr/share/texmf-dist/tex/latex/l3kernel/expl3.sty" 1775415801 6558 45786cbbf5684a09ee65aa45a7b367e0 ""
+  "/usr/share/texmf-dist/tex/latex/l3packages/xparse/xparse.sty" 1775415801 10176 c2fc1c663b3f3899ddac6e6ed3fb1d7e ""
+  "/usr/share/texmf-dist/web2c/texmf.cnf" 1775415801 43569 fd570f2fa160877d211e859f687312ba ""
+  "/var/lib/texmf/web2c/pdftex/pdflatex.fmt" 1793693126 3084553 b3f907fd73b4809bd4cbf11067fee0e4 ""
+  "main.aux" 1795167250.66523 32 3985256e7290058c681f74d7a3565a19 "pdflatex"
+  (generated)
+  "main.aux"
+  "main.log"
+  "main.pdf"
+  (rewritten before read)
